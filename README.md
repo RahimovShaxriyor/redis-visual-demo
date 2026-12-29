@@ -181,7 +181,7 @@ redis-visual-demo
 ### 1. Клонировать проект
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/redis-visual-demo.git
+git clone https://github.com/RahimovShaxriyor/redis-visual-demo.git
 cd redis-visual-demo
 ```
 
